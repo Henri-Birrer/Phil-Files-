@@ -1,0 +1,1 @@
+Lege hier deine Bild- und Videodateien ab. Danach in gallery.json eintragen.
